@@ -1,0 +1,8 @@
+const Bot = require('ctk-musicbot');
+ 
+const musicbot = new Bot({
+  Token: 'MTUwNTkzNTY2OTY2NTQ2ODUwNw.G1Qh2h.FrFDqM4Fcp8yO5wzRlPUe4cjhrLHcDq5IjrVmk',
+  prefix: 'k!'
+});
+ 
+musicbot.start(k!play);
